@@ -112,3 +112,9 @@ docker run --rm --entrypoint pytest pdftxt-api -q
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/a-60-mb-fastapi-service-that-extracts-text-from-pdfs-and-why-it-beats-tika-for-the-90-case-42gf
+<!-- /sen-publish:links -->
